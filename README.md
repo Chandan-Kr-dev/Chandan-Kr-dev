@@ -102,7 +102,7 @@ My independent game development brand and platform, built to showcase my games, 
 <a href="https://github.com/Chandan-Kr-dev"><img src="./assets/connect-github.svg" alt="GitHub: Chandan-Kr-dev" width="49%" /></a>
 <a href="https://www.linkedin.com/in/chandankr-dev/"><img src="./assets/connect-linkedin.svg" alt="LinkedIn: chandankr-dev" width="49%" /></a>
 <a href="https://chandan.ai.in"><img src="./assets/connect-portfolio.svg" alt="Portfolio: chandan.ai.in" width="49%" /></a>
-<a href="https://kalpkantgames.vercel.app/"><img src="./assets/connect-kalpkant.svg" alt="Kalpkant Games: kalpkantgames.vercel.app" width="49%" /></a>
+<a href="https://kalpkantgames.vercel.app/"><img src="./assets/connect-kalpkant.svg" alt="Kalpkant Games: games.kalpkant.in" width="49%" /></a>
 
 </div>
 
